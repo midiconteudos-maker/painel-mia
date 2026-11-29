@@ -408,14 +408,6 @@
       "tier": 1,
       "fallback": true
     },
-    "matheuus__0": {
-      "username": "matheuus__0",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 40,
-      "tier": 1,
-      "fallback": true
-    },
     "kaua_nyrkbr1": {
       "username": "kaua_nyrkbr1",
       "totalMeses": 1,
@@ -506,14 +498,6 @@
     },
     "ands31_": {
       "username": "ands31_",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 30,
-      "tier": 1,
-      "fallback": true
-    },
-    "1yujin_": {
-      "username": "1yujin_",
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 30,
@@ -873,7 +857,7 @@
       "fallback": true
     }
   },
-  "count": 109,
-  "updatedAt": "2026-11-29T01:52:12.818Z",
+  "count": 107,
+  "updatedAt": "2026-11-29T11:29:10.900Z",
   "source": "points_fallback"
 }
