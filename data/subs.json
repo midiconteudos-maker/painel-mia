@@ -1,5 +1,13 @@
 {
   "users": {
+    "miapatinhas": {
+      "username": "miapatinhas",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 96000,
+      "tier": 1,
+      "fallback": true
+    },
     "n_ot_": {
       "username": "n_ot_",
       "totalMeses": 1,
@@ -857,7 +865,7 @@
       "fallback": true
     }
   },
-  "count": 107,
-  "updatedAt": "2026-11-29T11:29:10.900Z",
+  "count": 108,
+  "updatedAt": "2026-11-29T19:55:14.661Z",
   "source": "points_fallback"
 }
