@@ -528,14 +528,6 @@
       "tier": 1,
       "fallback": true
     },
-    "taldoluisz": {
-      "username": "taldoluisz",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 20,
-      "tier": 1,
-      "fallback": true
-    },
     "raffs_23": {
       "username": "raffs_23",
       "totalMeses": 1,
@@ -581,14 +573,6 @@
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 20,
-      "tier": 1,
-      "fallback": true
-    },
-    "waattashi": {
-      "username": "waattashi",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
       "tier": 1,
       "fallback": true
     },
@@ -865,7 +849,7 @@
       "fallback": true
     }
   },
-  "count": 108,
-  "updatedAt": "2026-11-30T02:26:01.585Z",
+  "count": 106,
+  "updatedAt": "2026-11-30T12:56:08.955Z",
   "source": "points_fallback"
 }

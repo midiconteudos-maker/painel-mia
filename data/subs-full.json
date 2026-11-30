@@ -528,14 +528,6 @@
     "fallback": true
   },
   {
-    "username": "taldoluisz",
-    "totalMeses": 1,
-    "meses": 1,
-    "patinhas": 20,
-    "tier": 1,
-    "fallback": true
-  },
-  {
     "username": "raffs_23",
     "totalMeses": 1,
     "meses": 1,
@@ -580,14 +572,6 @@
     "totalMeses": 1,
     "meses": 1,
     "patinhas": 20,
-    "tier": 1,
-    "fallback": true
-  },
-  {
-    "username": "waattashi",
-    "totalMeses": 1,
-    "meses": 1,
-    "patinhas": 10,
     "tier": 1,
     "fallback": true
   },
