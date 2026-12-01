@@ -12,7 +12,7 @@
       "username": "n_ot_",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 69920,
+      "patinhas": 70050,
       "tier": 1,
       "fallback": true
     },
@@ -20,7 +20,7 @@
       "username": "jarva571",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 17910,
+      "patinhas": 18910,
       "tier": 1,
       "fallback": true
     },
@@ -36,7 +36,7 @@
       "username": "wizebot",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 9750,
+      "patinhas": 9900,
       "tier": 1,
       "fallback": true
     },
@@ -44,7 +44,7 @@
       "username": "botrixoficial",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 7980,
+      "patinhas": 8130,
       "tier": 1,
       "fallback": true
     },
@@ -60,7 +60,7 @@
       "username": "swishj1",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 4830,
+      "patinhas": 4980,
       "tier": 1,
       "fallback": true
     },
@@ -76,7 +76,7 @@
       "username": "miapatinhas2",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 3140,
+      "patinhas": 3220,
       "tier": 1,
       "fallback": true
     },
@@ -173,6 +173,14 @@
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 160,
+      "tier": 1,
+      "fallback": true
+    },
+    "laupinho007": {
+      "username": "laupinho007",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 150,
       "tier": 1,
       "fallback": true
     },
@@ -496,6 +504,14 @@
       "tier": 1,
       "fallback": true
     },
+    "chloeey_": {
+      "username": "chloeey_",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 30,
+      "tier": 1,
+      "fallback": true
+    },
     "brunoketisui": {
       "username": "brunoketisui",
       "totalMeses": 1,
@@ -562,14 +578,6 @@
     },
     "faketubbies": {
       "username": "faketubbies",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 20,
-      "tier": 1,
-      "fallback": true
-    },
-    "chloeey_": {
-      "username": "chloeey_",
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 20,
@@ -849,7 +857,7 @@
       "fallback": true
     }
   },
-  "count": 106,
-  "updatedAt": "2026-11-30T12:56:08.955Z",
+  "count": 107,
+  "updatedAt": "2026-12-01T05:30:49.007Z",
   "source": "points_fallback"
 }
