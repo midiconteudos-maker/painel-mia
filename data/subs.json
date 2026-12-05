@@ -12,7 +12,7 @@
       "username": "n_ot_",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 70270,
+      "patinhas": 70380,
       "tier": 1,
       "fallback": true
     },
@@ -36,7 +36,7 @@
       "username": "wizebot",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 10140,
+      "patinhas": 10260,
       "tier": 1,
       "fallback": true
     },
@@ -44,7 +44,7 @@
       "username": "botrixoficial",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 8370,
+      "patinhas": 8490,
       "tier": 1,
       "fallback": true
     },
@@ -60,7 +60,7 @@
       "username": "swishj1",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 5130,
+      "patinhas": 5230,
       "tier": 1,
       "fallback": true
     },
@@ -104,6 +104,14 @@
       "tier": 1,
       "fallback": true
     },
+    "hakzzl": {
+      "username": "hakzzl",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 470,
+      "tier": 1,
+      "fallback": true
+    },
     "nightmarezztv": {
       "username": "nightmarezztv",
       "totalMeses": 1,
@@ -125,14 +133,6 @@
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 380,
-      "tier": 1,
-      "fallback": true
-    },
-    "hakzzl": {
-      "username": "hakzzl",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 370,
       "tier": 1,
       "fallback": true
     },
@@ -168,6 +168,14 @@
       "tier": 1,
       "fallback": true
     },
+    "laupinho007": {
+      "username": "laupinho007",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 200,
+      "tier": 1,
+      "fallback": true
+    },
     "kaptanwewtr": {
       "username": "kaptanwewtr",
       "totalMeses": 1,
@@ -181,14 +189,6 @@
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 160,
-      "tier": 1,
-      "fallback": true
-    },
-    "laupinho007": {
-      "username": "laupinho007",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 150,
       "tier": 1,
       "fallback": true
     },
@@ -253,6 +253,14 @@
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 100,
+      "tier": 1,
+      "fallback": true
+    },
+    "pinguim_malvadaoo": {
+      "username": "pinguim_malvadaoo",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 90,
       "tier": 1,
       "fallback": true
     },
@@ -849,7 +857,7 @@
       "fallback": true
     }
   },
-  "count": 106,
-  "updatedAt": "2026-12-04T22:19:00.057Z",
+  "count": 107,
+  "updatedAt": "2026-12-05T06:00:06.689Z",
   "source": "points_fallback"
 }
