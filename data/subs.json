@@ -12,7 +12,7 @@
       "username": "n_ot_",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 70560,
+      "patinhas": 70620,
       "tier": 1,
       "fallback": true
     },
@@ -36,7 +36,7 @@
       "username": "wizebot",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 10460,
+      "patinhas": 10560,
       "tier": 1,
       "fallback": true
     },
@@ -44,7 +44,7 @@
       "username": "botrixoficial",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 8690,
+      "patinhas": 8790,
       "tier": 1,
       "fallback": true
     },
@@ -60,7 +60,7 @@
       "username": "swishj1",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 5250,
+      "patinhas": 5280,
       "tier": 1,
       "fallback": true
     },
@@ -80,19 +80,19 @@
       "tier": 1,
       "fallback": true
     },
-    "miapatinhas2": {
-      "username": "miapatinhas2",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 3650,
-      "tier": 1,
-      "fallback": true
-    },
     "jaulinhoo": {
       "username": "jaulinhoo",
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 2900,
+      "tier": 1,
+      "fallback": true
+    },
+    "miapatinhas2": {
+      "username": "miapatinhas2",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 2750,
       "tier": 1,
       "fallback": true
     },
@@ -108,7 +108,7 @@
       "username": "hakzzl",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 640,
+      "patinhas": 740,
       "tier": 1,
       "fallback": true
     },
@@ -544,14 +544,6 @@
       "tier": 1,
       "fallback": true
     },
-    "zngvlr": {
-      "username": "zngvlr",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 20,
-      "tier": 1,
-      "fallback": true
-    },
     "ynecu14": {
       "username": "ynecu14",
       "totalMeses": 1,
@@ -865,7 +857,7 @@
       "fallback": true
     }
   },
-  "count": 108,
-  "updatedAt": "2026-12-05T23:49:57.030Z",
+  "count": 107,
+  "updatedAt": "2026-12-06T05:49:29.880Z",
   "source": "points_fallback"
 }
