@@ -496,14 +496,6 @@
       "tier": 1,
       "fallback": true
     },
-    "kynigos98": {
-      "username": "kynigos98",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 30,
-      "tier": 1,
-      "fallback": true
-    },
     "erroljayalt": {
       "username": "erroljayalt",
       "totalMeses": 1,
@@ -712,14 +704,6 @@
       "tier": 1,
       "fallback": true
     },
-    "lozano115191": {
-      "username": "lozano115191",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
     "loaadiinggg": {
       "username": "loaadiinggg",
       "totalMeses": 1,
@@ -857,7 +841,7 @@
       "fallback": true
     }
   },
-  "count": 107,
-  "updatedAt": "2026-12-06T23:54:52.087Z",
+  "count": 105,
+  "updatedAt": "2026-12-07T06:13:57.678Z",
   "source": "points_fallback"
 }
