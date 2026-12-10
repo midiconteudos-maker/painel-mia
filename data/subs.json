@@ -376,14 +376,6 @@
       "tier": 1,
       "fallback": true
     },
-    "anna75hz": {
-      "username": "anna75hz",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 60,
-      "tier": 1,
-      "fallback": true
-    },
     "tyqxx": {
       "username": "tyqxx",
       "totalMeses": 1,
@@ -624,14 +616,6 @@
       "tier": 1,
       "fallback": true
     },
-    "sidoka_sz": {
-      "username": "sidoka_sz",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
     "seftzera": {
       "username": "seftzera",
       "totalMeses": 1,
@@ -752,14 +736,6 @@
       "tier": 1,
       "fallback": true
     },
-    "gl7xd": {
-      "username": "gl7xd",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
     "fentarix": {
       "username": "fentarix",
       "totalMeses": 1,
@@ -849,7 +825,7 @@
       "fallback": true
     }
   },
-  "count": 106,
-  "updatedAt": "2026-12-10T02:24:03.122Z",
+  "count": 103,
+  "updatedAt": "2026-12-10T17:43:02.152Z",
   "source": "points_fallback"
 }
