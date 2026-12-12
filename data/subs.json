@@ -696,14 +696,6 @@
       "tier": 1,
       "fallback": true
     },
-    "luizfernando14": {
-      "username": "luizfernando14",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
     "loaadiinggg": {
       "username": "loaadiinggg",
       "totalMeses": 1,
@@ -730,14 +722,6 @@
     },
     "juweu": {
       "username": "juweu",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
-    "juniorreisz": {
-      "username": "juniorreisz",
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 10,
@@ -778,14 +762,6 @@
     },
     "ctrl_yunnabi": {
       "username": "ctrl_yunnabi",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
-    "crowsundervein": {
-      "username": "crowsundervein",
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 10,
@@ -841,7 +817,7 @@
       "fallback": true
     }
   },
-  "count": 105,
-  "updatedAt": "2026-12-12T02:08:59.442Z",
+  "count": 102,
+  "updatedAt": "2026-12-12T17:43:33.713Z",
   "source": "points_fallback"
 }
