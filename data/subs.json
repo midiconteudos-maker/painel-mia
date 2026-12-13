@@ -12,7 +12,7 @@
       "username": "n_ot_",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 71570,
+      "patinhas": 71750,
       "tier": 1,
       "fallback": true
     },
@@ -20,7 +20,7 @@
       "username": "jarva571",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 18970,
+      "patinhas": 22370,
       "tier": 1,
       "fallback": true
     },
@@ -36,7 +36,7 @@
       "username": "wizebot",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 11650,
+      "patinhas": 11950,
       "tier": 1,
       "fallback": true
     },
@@ -44,7 +44,7 @@
       "username": "botrixoficial",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 9880,
+      "patinhas": 10180,
       "tier": 1,
       "fallback": true
     },
@@ -60,7 +60,7 @@
       "username": "swishj1",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 6020,
+      "patinhas": 6290,
       "tier": 1,
       "fallback": true
     },
@@ -84,7 +84,7 @@
       "username": "miapatinhas2",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 3590,
+      "patinhas": 3730,
       "tier": 1,
       "fallback": true
     },
@@ -108,7 +108,7 @@
       "username": "hakzzl",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 790,
+      "patinhas": 1010,
       "tier": 1,
       "fallback": true
     },
@@ -680,6 +680,14 @@
       "tier": 1,
       "fallback": true
     },
+    "nerd_classical": {
+      "username": "nerd_classical",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 10,
+      "tier": 1,
+      "fallback": true
+    },
     "lurxx": {
       "username": "lurxx",
       "totalMeses": 1,
@@ -817,7 +825,7 @@
       "fallback": true
     }
   },
-  "count": 102,
-  "updatedAt": "2026-12-12T17:43:33.713Z",
+  "count": 103,
+  "updatedAt": "2026-12-13T07:18:50.252Z",
   "source": "points_fallback"
 }
