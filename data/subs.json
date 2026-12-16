@@ -12,7 +12,7 @@
       "username": "n_ot_",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 74650,
+      "patinhas": 76550,
       "tier": 1,
       "fallback": true
     },
@@ -36,7 +36,7 @@
       "username": "wizebot",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 12100,
+      "patinhas": 12290,
       "tier": 1,
       "fallback": true
     },
@@ -44,7 +44,7 @@
       "username": "botrixoficial",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 10330,
+      "patinhas": 10520,
       "tier": 1,
       "fallback": true
     },
@@ -60,7 +60,7 @@
       "username": "swishj1",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 6440,
+      "patinhas": 6550,
       "tier": 1,
       "fallback": true
     },
@@ -84,7 +84,7 @@
       "username": "miapatinhas2",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 3880,
+      "patinhas": 4040,
       "tier": 1,
       "fallback": true
     },
@@ -108,7 +108,7 @@
       "username": "hakzzl",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 1010,
+      "patinhas": 1070,
       "tier": 1,
       "fallback": true
     },
@@ -117,6 +117,14 @@
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 580,
+      "tier": 1,
+      "fallback": true
+    },
+    "mutano_mg": {
+      "username": "mutano_mg",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 500,
       "tier": 1,
       "fallback": true
     },
@@ -133,14 +141,6 @@
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 440,
-      "tier": 1,
-      "fallback": true
-    },
-    "mutano_mg": {
-      "username": "mutano_mg",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 400,
       "tier": 1,
       "fallback": true
     },
@@ -720,14 +720,6 @@
       "tier": 1,
       "fallback": true
     },
-    "kaaaeeeeel": {
-      "username": "kaaaeeeeel",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
     "k4eemfim": {
       "username": "k4eemfim",
       "totalMeses": 1,
@@ -833,7 +825,7 @@
       "fallback": true
     }
   },
-  "count": 104,
-  "updatedAt": "2026-12-15T15:15:16.826Z",
+  "count": 103,
+  "updatedAt": "2026-12-16T08:22:05.424Z",
   "source": "points_fallback"
 }
