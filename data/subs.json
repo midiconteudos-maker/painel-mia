@@ -704,14 +704,6 @@
       "tier": 1,
       "fallback": true
     },
-    "lukayz1": {
-      "username": "lukayz1",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
     "loaadiinggg": {
       "username": "loaadiinggg",
       "totalMeses": 1,
@@ -800,14 +792,6 @@
       "tier": 1,
       "fallback": true
     },
-    "allonne3": {
-      "username": "allonne3",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
     "alencar_jpeg": {
       "username": "alencar_jpeg",
       "totalMeses": 1,
@@ -825,7 +809,7 @@
       "fallback": true
     }
   },
-  "count": 103,
-  "updatedAt": "2026-12-17T01:42:11.260Z",
+  "count": 101,
+  "updatedAt": "2026-12-17T09:15:50.080Z",
   "source": "points_fallback"
 }
