@@ -12,7 +12,7 @@
       "username": "n_ot_",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 76550,
+      "patinhas": 78050,
       "tier": 1,
       "fallback": true
     },
@@ -36,7 +36,7 @@
       "username": "wizebot",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 12290,
+      "patinhas": 12450,
       "tier": 1,
       "fallback": true
     },
@@ -44,7 +44,7 @@
       "username": "botrixoficial",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 10520,
+      "patinhas": 10680,
       "tier": 1,
       "fallback": true
     },
@@ -72,19 +72,19 @@
       "tier": 1,
       "fallback": true
     },
+    "miapatinhas2": {
+      "username": "miapatinhas2",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 4200,
+      "tier": 1,
+      "fallback": true
+    },
     "tryie1": {
       "username": "tryie1",
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 4130,
-      "tier": 1,
-      "fallback": true
-    },
-    "miapatinhas2": {
-      "username": "miapatinhas2",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 4040,
       "tier": 1,
       "fallback": true
     },
@@ -108,7 +108,7 @@
       "username": "hakzzl",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 1070,
+      "patinhas": 1200,
       "tier": 1,
       "fallback": true
     },
@@ -152,6 +152,14 @@
       "tier": 1,
       "fallback": true
     },
+    "laupinho007": {
+      "username": "laupinho007",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 300,
+      "tier": 1,
+      "fallback": true
+    },
     "stazblood97": {
       "username": "stazblood97",
       "totalMeses": 1,
@@ -173,14 +181,6 @@
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 220,
-      "tier": 1,
-      "fallback": true
-    },
-    "laupinho007": {
-      "username": "laupinho007",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 200,
       "tier": 1,
       "fallback": true
     },
@@ -810,6 +810,6 @@
     }
   },
   "count": 101,
-  "updatedAt": "2026-12-17T21:46:34.476Z",
+  "updatedAt": "2026-12-18T03:56:03.324Z",
   "source": "points_fallback"
 }

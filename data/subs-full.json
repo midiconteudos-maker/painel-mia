@@ -11,7 +11,7 @@
     "username": "n_ot_",
     "totalMeses": 1,
     "meses": 1,
-    "patinhas": 76550,
+    "patinhas": 78050,
     "tier": 1,
     "fallback": true
   },
@@ -35,7 +35,7 @@
     "username": "wizebot",
     "totalMeses": 1,
     "meses": 1,
-    "patinhas": 12290,
+    "patinhas": 12450,
     "tier": 1,
     "fallback": true
   },
@@ -43,7 +43,7 @@
     "username": "botrixoficial",
     "totalMeses": 1,
     "meses": 1,
-    "patinhas": 10520,
+    "patinhas": 10680,
     "tier": 1,
     "fallback": true
   },
@@ -72,18 +72,18 @@
     "fallback": true
   },
   {
-    "username": "tryie1",
+    "username": "miapatinhas2",
     "totalMeses": 1,
     "meses": 1,
-    "patinhas": 4130,
+    "patinhas": 4200,
     "tier": 1,
     "fallback": true
   },
   {
-    "username": "miapatinhas2",
+    "username": "tryie1",
     "totalMeses": 1,
     "meses": 1,
-    "patinhas": 4040,
+    "patinhas": 4130,
     "tier": 1,
     "fallback": true
   },
@@ -107,7 +107,7 @@
     "username": "hakzzl",
     "totalMeses": 1,
     "meses": 1,
-    "patinhas": 1070,
+    "patinhas": 1200,
     "tier": 1,
     "fallback": true
   },
@@ -152,6 +152,14 @@
     "fallback": true
   },
   {
+    "username": "laupinho007",
+    "totalMeses": 1,
+    "meses": 1,
+    "patinhas": 300,
+    "tier": 1,
+    "fallback": true
+  },
+  {
     "username": "stazblood97",
     "totalMeses": 1,
     "meses": 1,
@@ -172,14 +180,6 @@
     "totalMeses": 1,
     "meses": 1,
     "patinhas": 220,
-    "tier": 1,
-    "fallback": true
-  },
-  {
-    "username": "laupinho007",
-    "totalMeses": 1,
-    "meses": 1,
-    "patinhas": 200,
     "tier": 1,
     "fallback": true
   },
