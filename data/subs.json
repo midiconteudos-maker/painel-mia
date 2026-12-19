@@ -72,19 +72,19 @@
       "tier": 1,
       "fallback": true
     },
-    "miapatinhas2": {
-      "username": "miapatinhas2",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 4330,
-      "tier": 1,
-      "fallback": true
-    },
     "tryie1": {
       "username": "tryie1",
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 4130,
+      "tier": 1,
+      "fallback": true
+    },
+    "miapatinhas2": {
+      "username": "miapatinhas2",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 3330,
       "tier": 1,
       "fallback": true
     },
@@ -802,6 +802,6 @@
     }
   },
   "count": 100,
-  "updatedAt": "2026-12-19T03:52:19.044Z",
+  "updatedAt": "2026-12-19T11:29:20.435Z",
   "source": "points_fallback"
 }

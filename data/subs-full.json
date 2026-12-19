@@ -72,18 +72,18 @@
     "fallback": true
   },
   {
-    "username": "miapatinhas2",
-    "totalMeses": 1,
-    "meses": 1,
-    "patinhas": 4330,
-    "tier": 1,
-    "fallback": true
-  },
-  {
     "username": "tryie1",
     "totalMeses": 1,
     "meses": 1,
     "patinhas": 4130,
+    "tier": 1,
+    "fallback": true
+  },
+  {
+    "username": "miapatinhas2",
+    "totalMeses": 1,
+    "meses": 1,
+    "patinhas": 3330,
     "tier": 1,
     "fallback": true
   },
