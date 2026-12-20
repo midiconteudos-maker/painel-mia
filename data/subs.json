@@ -12,7 +12,7 @@
       "username": "n_ot_",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 81750,
+      "patinhas": 82850,
       "tier": 1,
       "fallback": true
     },
@@ -36,7 +36,7 @@
       "username": "wizebot",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 12820,
+      "patinhas": 12930,
       "tier": 1,
       "fallback": true
     },
@@ -44,7 +44,7 @@
       "username": "botrixoficial",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 11050,
+      "patinhas": 11160,
       "tier": 1,
       "fallback": true
     },
@@ -84,7 +84,7 @@
       "username": "miapatinhas2",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 3430,
+      "patinhas": 3530,
       "tier": 1,
       "fallback": true
     },
@@ -184,6 +184,14 @@
       "tier": 1,
       "fallback": true
     },
+    "silasabner": {
+      "username": "silasabner",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 210,
+      "tier": 1,
+      "fallback": true
+    },
     "kaptanwewtr": {
       "username": "kaptanwewtr",
       "totalMeses": 1,
@@ -218,6 +226,14 @@
     },
     "largatixormt": {
       "username": "largatixormt",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 140,
+      "tier": 1,
+      "fallback": true
+    },
+    "cruvii": {
+      "username": "cruvii",
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 140,
@@ -306,14 +322,6 @@
     },
     "magicmdk": {
       "username": "magicmdk",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 80,
-      "tier": 1,
-      "fallback": true
-    },
-    "cruvii": {
-      "username": "cruvii",
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 80,
@@ -825,7 +833,7 @@
       "fallback": true
     }
   },
-  "count": 103,
-  "updatedAt": "2026-12-19T23:43:18.753Z",
+  "count": 104,
+  "updatedAt": "2026-12-20T03:39:56.744Z",
   "source": "points_fallback"
 }
