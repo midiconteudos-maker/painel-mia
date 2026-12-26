@@ -12,7 +12,7 @@
       "username": "n_ot_",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 87650,
+      "patinhas": 88850,
       "tier": 1,
       "fallback": true
     },
@@ -36,7 +36,7 @@
       "username": "wizebot",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 13570,
+      "patinhas": 13760,
       "tier": 1,
       "fallback": true
     },
@@ -44,7 +44,7 @@
       "username": "botrixoficial",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 11800,
+      "patinhas": 11990,
       "tier": 1,
       "fallback": true
     },
@@ -72,19 +72,19 @@
       "tier": 1,
       "fallback": true
     },
+    "miapatinhas2": {
+      "username": "miapatinhas2",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 4300,
+      "tier": 1,
+      "fallback": true
+    },
     "tryie1": {
       "username": "tryie1",
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 4130,
-      "tier": 1,
-      "fallback": true
-    },
-    "miapatinhas2": {
-      "username": "miapatinhas2",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 4110,
       "tier": 1,
       "fallback": true
     },
@@ -280,6 +280,14 @@
       "tier": 1,
       "fallback": true
     },
+    "xocop1nh": {
+      "username": "xocop1nh",
+      "totalMeses": 1,
+      "meses": 1,
+      "patinhas": 110,
+      "tier": 1,
+      "fallback": true
+    },
     "shimmfps": {
       "username": "shimmfps",
       "totalMeses": 1,
@@ -360,8 +368,8 @@
       "tier": 1,
       "fallback": true
     },
-    "xocop1nh": {
-      "username": "xocop1nh",
+    "padinquevedo": {
+      "username": "padinquevedo",
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 60,
@@ -485,14 +493,6 @@
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 50,
-      "tier": 1,
-      "fallback": true
-    },
-    "padinquevedo": {
-      "username": "padinquevedo",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 40,
       "tier": 1,
       "fallback": true
     },
@@ -890,6 +890,6 @@
     }
   },
   "count": 111,
-  "updatedAt": "2026-12-26T00:54:13.818Z",
+  "updatedAt": "2026-12-26T09:25:58.153Z",
   "source": "points_fallback"
 }
