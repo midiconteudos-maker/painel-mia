@@ -504,14 +504,6 @@
       "tier": 1,
       "fallback": true
     },
-    "arenavalorantt": {
-      "username": "arenavalorantt",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 40,
-      "tier": 1,
-      "fallback": true
-    },
     "xxatlanttaxx": {
       "username": "xxatlanttaxx",
       "totalMeses": 1,
@@ -897,7 +889,7 @@
       "fallback": true
     }
   },
-  "count": 112,
-  "updatedAt": "2026-12-27T04:19:42.860Z",
+  "count": 111,
+  "updatedAt": "2026-12-27T12:40:21.648Z",
   "source": "points_fallback"
 }
