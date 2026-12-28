@@ -520,14 +520,6 @@
       "tier": 1,
       "fallback": true
     },
-    "erroljayalt": {
-      "username": "erroljayalt",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 30,
-      "tier": 1,
-      "fallback": true
-    },
     "draco_tr": {
       "username": "draco_tr",
       "totalMeses": 1,
@@ -704,14 +696,6 @@
       "tier": 1,
       "fallback": true
     },
-    "ragnael_tb": {
-      "username": "ragnael_tb",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
     "pffof48": {
       "username": "pffof48",
       "totalMeses": 1,
@@ -800,14 +784,6 @@
       "tier": 1,
       "fallback": true
     },
-    "fentarix": {
-      "username": "fentarix",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
     "felipesilvakawk": {
       "username": "felipesilvakawk",
       "totalMeses": 1,
@@ -856,14 +832,6 @@
       "tier": 1,
       "fallback": true
     },
-    "bayitua": {
-      "username": "bayitua",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
     "alencar_jpeg": {
       "username": "alencar_jpeg",
       "totalMeses": 1,
@@ -889,7 +857,7 @@
       "fallback": true
     }
   },
-  "count": 111,
-  "updatedAt": "2026-12-28T00:34:12.210Z",
+  "count": 107,
+  "updatedAt": "2026-12-28T10:50:53.690Z",
   "source": "points_fallback"
 }
