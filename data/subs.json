@@ -352,14 +352,6 @@
       "tier": 1,
       "fallback": true
     },
-    "decasrj": {
-      "username": "decasrj",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 70,
-      "tier": 1,
-      "fallback": true
-    },
     "darkhaniel": {
       "username": "darkhaniel",
       "totalMeses": 1,
@@ -544,14 +536,6 @@
       "tier": 1,
       "fallback": true
     },
-    "ands31_": {
-      "username": "ands31_",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 30,
-      "tier": 1,
-      "fallback": true
-    },
     "ynecu14": {
       "username": "ynecu14",
       "totalMeses": 1,
@@ -712,14 +696,6 @@
       "tier": 1,
       "fallback": true
     },
-    "notregularinvestor": {
-      "username": "notregularinvestor",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
     "nightmaregirlyy": {
       "username": "nightmaregirlyy",
       "totalMeses": 1,
@@ -792,24 +768,8 @@
       "tier": 1,
       "fallback": true
     },
-    "darkwaronline_": {
-      "username": "darkwaronline_",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
     "ctrl_yunnabi": {
       "username": "ctrl_yunnabi",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
-    "calveofc": {
-      "username": "calveofc",
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 10,
@@ -826,14 +786,6 @@
     },
     "bk_022": {
       "username": "bk_022",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
-    "alencar_jpeg": {
-      "username": "alencar_jpeg",
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 10,
@@ -857,7 +809,7 @@
       "fallback": true
     }
   },
-  "count": 107,
-  "updatedAt": "2026-12-28T21:58:18.011Z",
+  "count": 101,
+  "updatedAt": "2026-12-29T05:55:24.336Z",
   "source": "points_fallback"
 }
