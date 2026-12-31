@@ -12,7 +12,7 @@
       "username": "n_ot_",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 91450,
+      "patinhas": 92250,
       "tier": 1,
       "fallback": true
     },
@@ -36,7 +36,7 @@
       "username": "wizebot",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 14220,
+      "patinhas": 14360,
       "tier": 1,
       "fallback": true
     },
@@ -44,7 +44,7 @@
       "username": "botrixoficial",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 12450,
+      "patinhas": 12590,
       "tier": 1,
       "fallback": true
     },
@@ -52,7 +52,7 @@
       "username": "swishj1",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 7050,
+      "patinhas": 7110,
       "tier": 1,
       "fallback": true
     },
@@ -76,7 +76,7 @@
       "username": "miapatinhas2",
       "totalMeses": 1,
       "meses": 1,
-      "patinhas": 4750,
+      "patinhas": 4760,
       "tier": 1,
       "fallback": true
     },
@@ -568,8 +568,8 @@
       "tier": 1,
       "fallback": true
     },
-    "faketubbies": {
-      "username": "faketubbies",
+    "gabycoelha": {
+      "username": "gabycoelha",
       "totalMeses": 1,
       "meses": 1,
       "patinhas": 20,
@@ -746,6 +746,6 @@
     }
   },
   "count": 93,
-  "updatedAt": "2026-12-30T21:02:42.741Z",
+  "updatedAt": "2026-12-31T04:59:36.539Z",
   "source": "points_fallback"
 }
