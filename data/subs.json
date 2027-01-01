@@ -368,14 +368,6 @@
       "tier": 1,
       "fallback": true
     },
-    "guizyin": {
-      "username": "guizyin",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 60,
-      "tier": 1,
-      "fallback": true
-    },
     "fnandss": {
       "username": "fnandss",
       "totalMeses": 1,
@@ -704,14 +696,6 @@
       "tier": 1,
       "fallback": true
     },
-    "felipesilvakawk": {
-      "username": "felipesilvakawk",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
     "ctrl_yunnabi": {
       "username": "ctrl_yunnabi",
       "totalMeses": 1,
@@ -745,7 +729,7 @@
       "fallback": true
     }
   },
-  "count": 93,
-  "updatedAt": "2026-12-31T21:11:34.013Z",
+  "count": 91,
+  "updatedAt": "2027-01-01T05:22:40.399Z",
   "source": "points_fallback"
 }
