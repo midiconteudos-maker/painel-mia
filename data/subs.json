@@ -608,14 +608,6 @@
       "tier": 1,
       "fallback": true
     },
-    "seftzera": {
-      "username": "seftzera",
-      "totalMeses": 1,
-      "meses": 1,
-      "patinhas": 10,
-      "tier": 1,
-      "fallback": true
-    },
     "re4lxavier": {
       "username": "re4lxavier",
       "totalMeses": 1,
@@ -737,7 +729,7 @@
       "fallback": true
     }
   },
-  "count": 92,
-  "updatedAt": "2027-01-02T04:51:24.420Z",
+  "count": 91,
+  "updatedAt": "2027-01-02T13:00:14.100Z",
   "source": "points_fallback"
 }
